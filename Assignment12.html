@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+  table { border-collapse: collapse; width: 600px; font-family: Arial; }
+  th, td { border: 1px solid #000; padding: 8px; }
+  .title { text-align: center; font-weight: bold; }
+  .subtitle { text-align: center; font-size: 14px; }
+  thead th { background: #2f75b5; color: white; text-align: center; }
+  .total { background: #d9eaf7; font-weight: bold; }
+  .missing { background: #f8d7da; }
+  .right { text-align: right; }
+</style>
+</head>
+<body>
+<table>
+  <tr><td colspan="5" class="title">TABLE 1</td></tr>
+  <tr><td colspan="5" class="subtitle">Sales Data of Electronic Division</td></tr>
+  <thead>
+    <tr><th>NO</th><th>CUSTOMER</th><th>ITEM</th><th>DATE</th><th>AMOUNT</th></tr>
+  </thead>
+  <tr><td>1</td><td>Andrew</td><td>Television</td><td>June 07, 2016</td><td class="right">2,500</td></tr>
+  <tr><td>2</td><td>Bryan</td><td>Washing Machine</td><td>July 10, 2016</td><td class="right">1,100</td></tr>
+  <tr><td>3</td><td>Cherly</td><td>Water Dispenser</td><td>August 11, 2016</td><td class="right">95</td></tr>
+  <tr><td>4</td><td>Dean</td><td>Refrigerator</td><td>September 15, 2016</td><td class="right">583</td></tr>
+  <tr><td>5</td><td>Esryl</td><td>Wall Fan</td><td>October 11, 2016</td><td class="right">45</td></tr>
+  <tr><td>6</td><td>Franky</td><td>Steam Iron</td><td>October 17, 2016</td><td class="missing"></td></tr>
+  <tr><td>7</td><td>Gerry</td><td>Air Conditioner</td><td>November 17, 2016</td><td class="right">325</td></tr>
+  <tr class="total"><td colspan="4">TOTAL</td><td class="right">4,648</td></tr>
+</table>
+</body>
+</html>

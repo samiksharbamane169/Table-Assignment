@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Time Table</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+    }
+
+    table {
+        border-collapse: collapse;
+        margin: 20px auto;
+        text-align: center;
+    }
+
+    th, td {
+        border: 1px solid #555;
+        padding: 12px 20px;
+    }
+
+    h2 {
+        text-align: center;
+    }
+
+    .hours {
+        font-weight: bold;
+    }
+
+    .lunch {
+        font-weight: bold;
+    }
+</style>
+</head>
+<body>
+
+<h2>Time Table</h2>
+
+<table>
+    <tr>
+        <td rowspan="7" class="hours">Hours</td>
+        <th>Mon</th>
+        <th>Tue</th>
+        <th>Wed</th>
+        <th>Thu</th>
+        <th>Fri</th>
+    </tr>
+
+    <tr>
+        <td>Science</td>
+        <td>Maths</td>
+        <td>Science</td>
+        <td>Maths</td>
+        <td>Arts</td>
+    </tr>
+
+    <tr>
+        <td>Social</td>
+        <td>History</td>
+        <td>English</td>
+        <td>Social</td>
+        <td>Sports</td>
+    </tr>
+
+    <tr>
+        <td colspan="5" class="lunch">Lunch</td>
+    </tr>
+
+    <tr>
+        <td>Science</td>
+        <td>Maths</td>
+        <td>Science</td>
+        <td>Maths</td>
+        <td rowspan="2">Project</td>
+    </tr>
+
+    <tr>
+        <td>Social</td>
+        <td>History</td>
+        <td>English</td>
+        <td>Social</td>
+    </tr>
+</table>
+
+</body>
+</html>
